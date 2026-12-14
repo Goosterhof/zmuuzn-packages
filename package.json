@@ -7,5 +7,16 @@
     "build": "npm run build --workspaces",
     "test": "npm run test --workspaces",
     "dev": "npm run dev -w packages/lab-nav"
+  },
+  "devDependencies": {
+    "typescript": "npm:typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2"
+  },
+  "overrides": {
+    "unplugin-dts": {
+      "typescript": "$typescript"
+    },
+    "vue-tsc": {
+      "typescript": "$typescript"
+    }
   }
 }
